@@ -1,0 +1,16 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner scanner = new Scanner(System.in);
+      double a = scanner.nextDouble();
+      for(int d = 5 ; d >= 1 ; d--){
+      System.out.println(String.format("%." + d + "f", a));
+    }
+        
+        
+        System.out.println(String.format("%.0f", a));
+        
+        scanner.close();
+    }
+}
